@@ -73,12 +73,17 @@ article {
 article p:not(.role) {
   color: var(--card-foreground);
 }
+    #documents { padding-top: 4rem; }
+    .document-links { list-style: none; margin: 1rem 0 0; padding: 0; display: grid; gap: .5rem; }
+    .document-links a { display: block; padding: .5rem .7rem; border: 1px solid currentColor; border-radius: .375rem; text-decoration: none; }
+    .document-links a:hover { text-decoration: underline; }
+    .document-links span { font-size: .8em; }
   </style>
 </head>
 <body>
   <header>
     <a href="./" aria-label="Michael Sutton home"><strong>Michael Sutton</strong></a>
-    <nav aria-label="Main navigation"><a href="#work">Work</a><a href="#photography">Photography</a><a href="#about">About</a></nav>
+    <nav aria-label="Main navigation"><a href="#work">Work</a><a href="#photography">Photography</a><a href="#documents">Documents</a><a href="#about">About</a></nav>
   </header>
   <main>
     <section class="hero" aria-labelledby="intro">
@@ -138,6 +143,45 @@ article p:not(.role) {
         <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DWXEraJCSXD/" data-instgrm-version="14">
           <p><a href="https://www.instagram.com/p/DWXEraJCSXD/">View photography post 7 on Instagram</a></p>
         </blockquote>
+      </div>
+    </section>
+    <section id="documents" aria-labelledby="documents-title">
+      <h2 id="documents-title">Production Documents</h2>
+      <div class="projects">
+        <article>
+          <h3>TV Commercial</h3>
+          <p>Mean Joe Greene</p>
+          <ul class="document-links">
+            <li><a href="documents/commercial-script.pdf">Color-coded script <span>(PDF)</span></a></li>
+            <li><a href="documents/commercial-breakdown.pdf">Breakdown sheet <span>(PDF)</span></a></li>
+          </ul>
+        </article>
+        <article>
+          <h3>Production Budget</h3>
+          <p>Houston Astros Opening Day</p>
+          <ul class="document-links">
+            <li><a href="documents/astros-budget.pdf">AICP budget <span>(PDF)</span></a></li>
+          </ul>
+        </article>
+        <article>
+          <h3>Theatrical Preproduction</h3>
+          <p>The Devil Wears Prada</p>
+          <ul class="document-links">
+            <li><a href="documents/script-book.pdf">Script book <span>(PDF)</span></a></li>
+            <li><a href="documents/actors-day-out-of-days.pdf">Actors Day Out of Days <span>(PDF)</span></a></li>
+            <li><a href="documents/cast-list.pdf">Cast list <span>(PDF)</span></a></li>
+            <li><a href="documents/location-list.pdf">Location list <span>(PDF)</span></a></li>
+            <li><a href="documents/shooting-schedule.pdf">Shooting schedule <span>(PDF)</span></a></li>
+            <li><a href="documents/strip-board.pdf">Strip board <span>(PDF)</span></a></li>
+            <li><a href="documents/call-sheet.pdf">Call sheet <span>(PDF)</span></a></li>
+          </ul>
+        </article>
+        <article>
+          <h3>Résumé</h3>
+          <ul class="document-links">
+            <li><a href="documents/michael-sutton-resume.pdf">View résumé <span>(PDF)</span></a></li>
+          </ul>
+        </article>
       </div>
     </section>
     <section id="about" aria-labelledby="about-title">
