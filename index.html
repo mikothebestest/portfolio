@@ -23,6 +23,8 @@
     h2 { font-size: clamp(2.4rem, 6vw, 4.25rem); margin: 0 0 1.25rem; }
     p { color: #d2c9bb; line-height: 1.65; max-width: 58ch; }
     .hero p:not(.eyebrow) { font-size: 1.15rem; }
+    .portfolio-video { max-width: 48rem; margin-top: 2rem; }
+    .portfolio-video iframe { display: block; width: 100%; aspect-ratio: 16 / 9; border: 0; }
     .projects { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr)); gap: 1rem; }
     article { background: #24221e; border-top: 2px solid #f5bc76; padding: 1.25rem; }
     article h3 { font-size: 1.28rem; margin-block: .5rem; }
@@ -41,6 +43,11 @@
       <h1 id="intro">I’m Michael Sutton.</h1>
       <p>I work across film, editing, and preproduction. I want to make stories that help people feel seen and bring more of those stories into the media we watch.</p>
       <p><strong>Career target</strong> · Assistant Video Editor at Condé Nast (GQ)</p>
+      <section class="portfolio-video" aria-labelledby="video-title">
+        <h2 id="video-title">Portfolio video</h2>
+        <iframe src="https://www.youtube-nocookie.com/embed/UxIKspTvZvI" title="Michael Sutton’s portfolio video" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>
+        <p><a href="https://youtu.be/UxIKspTvZvI">Watch on YouTube</a></p>
+      </section>
       <a href="#work">Explore my work ↓</a>
     </section>
     <section id="work" aria-labelledby="work-title">
