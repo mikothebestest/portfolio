@@ -12,7 +12,7 @@
     header, main, footer { width: min(100% - 3rem, 72rem); margin-inline: auto; }
     header { display: flex; justify-content: space-between; align-items: center; padding-block: 1.5rem; border-bottom: 1px solid #565146; }
     header a { text-decoration: none; }
-    nav { display: flex; gap: 1.4rem; }
+    nav { display: flex; gap: clamp(.65rem, 3vw, 1.4rem); flex-wrap: wrap; justify-content: flex-end; }
     a { color: #f5bc76; }
     a:hover { text-decoration: underline; }
     a:focus-visible { outline: 2px solid #f5bc76; outline-offset: 5px; }
@@ -28,6 +28,9 @@
     .projects { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr)); gap: 1rem; }
     article { background: #24221e; border-top: 2px solid #f5bc76; padding: 1.25rem; }
     article h3 { font-size: 1.28rem; margin-block: .5rem; }
+    #photography { padding-top: 4rem; }
+    .photo-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 21rem), 1fr)); gap: 1.25rem; align-items: start; }
+    .photo-grid blockquote { box-sizing: border-box; margin: 0; }
     #about { padding-block: 4rem; }
     footer { padding-block: 1.5rem; border-top: 1px solid #565146; color: #d2c9bb; }
   </style>
@@ -35,7 +38,7 @@
 <body>
   <header>
     <a href="./" aria-label="Michael Sutton home"><strong>Michael Sutton</strong></a>
-    <nav aria-label="Main navigation"><a href="#work">Work</a><a href="#about">About</a></nav>
+    <nav aria-label="Main navigation"><a href="#work">Work</a><a href="#photography">Photography</a><a href="#about">About</a></nav>
   </header>
   <main>
     <section class="hero" aria-labelledby="intro">
@@ -70,11 +73,39 @@
         </article>
       </div>
     </section>
+    <section id="photography" aria-labelledby="photography-title">
+      <h2 id="photography-title">Photography</h2>
+      <p><a href="https://www.instagram.com/itsmy.views/">@itsmy.views on Instagram</a></p>
+      <div class="photo-grid">
+        <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DeXVSEfCfXA/" data-instgrm-version="14">
+          <p><a href="https://www.instagram.com/p/DeXVSEfCfXA/">View photography post 1 on Instagram</a></p>
+        </blockquote>
+        <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/Db1cQVMCTXo/" data-instgrm-version="14">
+          <p><a href="https://www.instagram.com/p/Db1cQVMCTXo/">View photography post 2 on Instagram</a></p>
+        </blockquote>
+        <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DYtn5BMvNlS/" data-instgrm-version="14">
+          <p><a href="https://www.instagram.com/p/DYtn5BMvNlS/">View photography post 3 on Instagram</a></p>
+        </blockquote>
+        <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DXIacz4DdmQ/" data-instgrm-version="14">
+          <p><a href="https://www.instagram.com/p/DXIacz4DdmQ/">View photography post 4 on Instagram</a></p>
+        </blockquote>
+        <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DWh_QafjUj6/" data-instgrm-version="14">
+          <p><a href="https://www.instagram.com/p/DWh_QafjUj6/">View photography post 5 on Instagram</a></p>
+        </blockquote>
+        <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DWc-HlFDeHW/" data-instgrm-version="14">
+          <p><a href="https://www.instagram.com/p/DWc-HlFDeHW/">View photography post 6 on Instagram</a></p>
+        </blockquote>
+        <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DWXEraJCSXD/" data-instgrm-version="14">
+          <p><a href="https://www.instagram.com/p/DWXEraJCSXD/">View photography post 7 on Instagram</a></p>
+        </blockquote>
+      </div>
+    </section>
     <section id="about" aria-labelledby="about-title">
       <h2 id="about-title">About me</h2>
       <p>My background is in media production at the University of Houston. I enjoy shaping a story in the edit and figuring out what it takes to get it made in the first place.</p>
     </section>
   </main>
   <footer>Michael Sutton · Media Production</footer>
+  <script async src="https://www.instagram.com/embed.js"></script>
 </body>
 </html>
