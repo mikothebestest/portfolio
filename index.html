@@ -78,6 +78,87 @@ article p:not(.role) {
     .document-links a { display: block; padding: .5rem .7rem; border: 1px solid currentColor; border-radius: .375rem; text-decoration: none; }
     .document-links a:hover { text-decoration: underline; }
     .document-links span { font-size: .8em; }
+    /* Portfolio layout */
+header {
+  gap: 1rem;
+}
+
+.hero {
+  padding-block: clamp(2.75rem, 7vw, 6rem);
+}
+
+.hero h1 {
+  font-size: clamp(2.8rem, 6vw, 5.5rem);
+  line-height: 1.05;
+}
+
+.portfolio-video {
+  padding: 1rem;
+  background: var(--card, #01021a);
+  border: 1px solid var(--border, #172554);
+  border-radius: .85rem;
+}
+
+.portfolio-video h2 {
+  font-family: inherit;
+  font-size: 1.15rem;
+  margin-bottom: .75rem;
+}
+
+.portfolio-video iframe {
+  border-radius: .45rem;
+}
+
+.portfolio-video p {
+  margin-bottom: 0;
+}
+
+.hero > a {
+  display: inline-block;
+  margin-top: 1rem;
+}
+
+#documents .projects {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 27rem), 1fr));
+  align-items: start;
+}
+
+#documents article {
+  padding: clamp(1rem, 3vw, 1.5rem);
+  border-radius: .85rem;
+}
+
+.document-links a {
+  display: flex;
+  justify-content: space-between;
+  gap: .75rem;
+  border-color: var(--border, #172554);
+  padding: .65rem .8rem;
+}
+
+.document-links a:hover {
+  background: var(--background, #111827);
+}
+
+@media (min-width: 820px) {
+  .hero {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
+    column-gap: clamp(2rem, 5vw, 4rem);
+    align-content: center;
+  }
+
+  .hero > :not(.portfolio-video) {
+    grid-column: 1;
+  }
+
+  .hero > .portfolio-video {
+    grid-column: 2;
+    grid-row: 1 / 6;
+    align-self: center;
+    margin-top: 0;
+  }
+}
   </style>
 </head>
 <body>
